@@ -1,0 +1,9 @@
+#!name=Win Pro Module
+#!desc=Shadowrocket module template for Win Pro
+#!author=hotm7785-spec
+
+[Script]
+winpro_resp = type=http-response, pattern=^https?:\/\/YOUR_DOMAIN\/.*$, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/hotm7785-spec/winpro-module/main/winpro.js
+
+[MITM]
+hostname = %APPEND% YOUR_DOMAIN
