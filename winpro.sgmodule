@@ -1,9 +1,9 @@
 #!name=Wink Module
-#!desc=Shadowrocket module for api-wink.meitumv.com
+#!desc=Shadowrocket module for Wink API domains
 #!author=hotm7785-spec
 
 [Script]
-wink_resp = type=http-response, pattern=^https?:\/\/api-wink\.meitumv\.com\/.*$, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/hotm7785-spec/winpro-module/main/winpro.js
+wink_resp = type=http-response, pattern=^https?:\/\/(api-wink\.meitumv\.com|api-winkcut\.meitu\.com|api-sub\.meitu\.com|api-sub-backup\.meitu\.com)\/.*$, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/hotm7785-spec/winpro-module/main/winpro.js
 
 [MITM]
-hostname = %APPEND% api-wink.meitumv.com
+hostname = %APPEND% api-wink.meitumv.com, api-winkcut.meitu.com, api-sub.meitu.com, api-sub-backup.meitu.com
