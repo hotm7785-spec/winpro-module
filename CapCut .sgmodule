@@ -1,0 +1,7 @@
+#!name=CapCut Network Helper
+#!desc=Routing and ad/telemetry rule template for Shadowrocket
+#!author=hotm7785-spec
+
+[Rule]
+USER-AGENT,CapCut*,PROXY
+DOMAIN-KEYWORD,capcut,PROXY
