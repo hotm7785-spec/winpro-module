@@ -7,7 +7,8 @@ if (!rawBody) {
     if (data && typeof data === "object") {
       if ("is_pro" in data) data.is_pro = true;
       if ("is_premium" in data) data.is_premium = true;
-      if ("expires_at" in data) data.expires_at = "2099-12-31T23:59:59Z";
+      if ("is_vip" in data) data.is_vip = true;
+      if ("vip" in data) data.vip = true;
     }
     $done({ body: JSON.stringify(data) });
   } catch (err) {
